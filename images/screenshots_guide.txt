@@ -1,0 +1,8 @@
+Place your dashboard screenshots in this folder before uploading to GitHub.
+
+Examples:
+- dashboard_main.png
+- dashboard_charts.png
+
+You can then link to them in your main README.md like this:
+![Main Dashboard](images/dashboard_main.png)

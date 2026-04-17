@@ -1,0 +1,518 @@
+Date,Category,Description,Amount,Type
+2025-04-01,Salary,Monthly salary,60000.0,Income
+2025-04-16,Freelance,Freelance project,14158.93,Income
+2025-04-16,Utilities,Utilities expense,1721.51,Expense
+2025-04-16,Transport,Transport expense,78.85,Expense
+2025-04-17,Transport,Transport expense,213.02,Expense
+2025-04-18,Health,Health expense,2623.19,Expense
+2025-04-20,Food & Dining,Food & Dining expense,475.27,Expense
+2025-04-21,Entertainment,Entertainment expense,406.19,Expense
+2025-04-23,Entertainment,Entertainment expense,937.96,Expense
+2025-04-23,Miscellaneous,Miscellaneous expense,933.73,Expense
+2025-04-23,Utilities,Utilities expense,733.02,Expense
+2025-04-23,Food & Dining,Food & Dining expense,105.61,Expense
+2025-04-25,Entertainment,Entertainment expense,293.75,Expense
+2025-04-27,Miscellaneous,Miscellaneous expense,692.41,Expense
+2025-04-28,Entertainment,Entertainment expense,1897.7,Expense
+2025-04-29,Entertainment,Entertainment expense,1384.1,Expense
+2025-04-30,Food & Dining,Food & Dining expense,486.68,Expense
+2025-04-30,Miscellaneous,Miscellaneous expense,647.98,Expense
+2025-05-01,Food & Dining,Food & Dining expense,265.54,Expense
+2025-05-01,Salary,Monthly salary,60000.0,Income
+2025-05-02,Health,Health expense,491.31,Expense
+2025-05-04,Food & Dining,Food & Dining expense,484.41,Expense
+2025-05-05,Food & Dining,Food & Dining expense,245.55,Expense
+2025-05-05,Entertainment,Entertainment expense,1777.51,Expense
+2025-05-06,Food & Dining,Food & Dining expense,246.99,Expense
+2025-05-06,Health,Health expense,867.21,Expense
+2025-05-07,Transport,Transport expense,148.73,Expense
+2025-05-07,Transport,Transport expense,246.75,Expense
+2025-05-08,Food & Dining,Food & Dining expense,397.0,Expense
+2025-05-08,Transport,Transport expense,152.43,Expense
+2025-05-11,Miscellaneous,Miscellaneous expense,770.65,Expense
+2025-05-12,Shopping,Shopping expense,3412.87,Expense
+2025-05-12,Miscellaneous,Miscellaneous expense,640.37,Expense
+2025-05-13,Food & Dining,Food & Dining expense,415.01,Expense
+2025-05-14,Food & Dining,Food & Dining expense,64.45,Expense
+2025-05-15,Miscellaneous,Miscellaneous expense,172.1,Expense
+2025-05-15,Transport,Transport expense,100.38,Expense
+2025-05-17,Food & Dining,Food & Dining expense,239.06,Expense
+2025-05-17,Transport,Transport expense,115.0,Expense
+2025-05-17,Transport,Transport expense,73.15,Expense
+2025-05-18,Entertainment,Entertainment expense,1035.68,Expense
+2025-05-18,Transport,Transport expense,184.73,Expense
+2025-05-19,Transport,Transport expense,176.23,Expense
+2025-05-21,Food & Dining,Food & Dining expense,405.5,Expense
+2025-05-21,Food & Dining,Food & Dining expense,357.98,Expense
+2025-05-22,Entertainment,Entertainment expense,1863.04,Expense
+2025-05-23,Food & Dining,Food & Dining expense,329.52,Expense
+2025-05-23,Transport,Transport expense,146.54,Expense
+2025-05-24,Utilities,Utilities expense,2576.43,Expense
+2025-05-24,Food & Dining,Food & Dining expense,484.93,Expense
+2025-05-25,Entertainment,Entertainment expense,622.09,Expense
+2025-05-25,Health,Health expense,1854.55,Expense
+2025-05-26,Health,Health expense,2639.51,Expense
+2025-05-27,Freelance,Freelance project,11733.92,Income
+2025-05-27,Transport,Transport expense,61.53,Expense
+2025-05-29,Health,Health expense,720.07,Expense
+2025-05-30,Food & Dining,Food & Dining expense,252.86,Expense
+2025-05-31,Transport,Transport expense,49.64,Expense
+2025-06-01,Salary,Monthly salary,60000.0,Income
+2025-06-01,Entertainment,Entertainment expense,1355.07,Expense
+2025-06-02,Transport,Transport expense,228.48,Expense
+2025-06-02,Entertainment,Entertainment expense,1692.83,Expense
+2025-06-04,Entertainment,Entertainment expense,837.74,Expense
+2025-06-04,Miscellaneous,Miscellaneous expense,681.71,Expense
+2025-06-05,Miscellaneous,Miscellaneous expense,287.01,Expense
+2025-06-05,Food & Dining,Food & Dining expense,499.68,Expense
+2025-06-07,Food & Dining,Food & Dining expense,93.52,Expense
+2025-06-07,Shopping,Shopping expense,4268.2,Expense
+2025-06-09,Food & Dining,Food & Dining expense,307.37,Expense
+2025-06-09,Shopping,Shopping expense,1484.79,Expense
+2025-06-10,Transport,Transport expense,82.03,Expense
+2025-06-10,Transport,Transport expense,175.75,Expense
+2025-06-10,Food & Dining,Food & Dining expense,135.59,Expense
+2025-06-11,Food & Dining,Food & Dining expense,121.99,Expense
+2025-06-12,Miscellaneous,Miscellaneous expense,890.85,Expense
+2025-06-13,Utilities,Utilities expense,1044.91,Expense
+2025-06-13,Shopping,Shopping expense,1236.95,Expense
+2025-06-13,Shopping,Shopping expense,3083.45,Expense
+2025-06-13,Transport,Transport expense,52.89,Expense
+2025-06-13,Health,Health expense,2057.47,Expense
+2025-06-14,Miscellaneous,Miscellaneous expense,463.76,Expense
+2025-06-14,Transport,Transport expense,181.44,Expense
+2025-06-16,Food & Dining,Food & Dining expense,386.16,Expense
+2025-06-17,Miscellaneous,Miscellaneous expense,841.77,Expense
+2025-06-19,Food & Dining,Food & Dining expense,334.88,Expense
+2025-06-20,Food & Dining,Food & Dining expense,349.22,Expense
+2025-06-20,Entertainment,Entertainment expense,1692.13,Expense
+2025-06-20,Food & Dining,Food & Dining expense,214.09,Expense
+2025-06-22,Food & Dining,Food & Dining expense,405.49,Expense
+2025-06-23,Shopping,Shopping expense,3504.1,Expense
+2025-06-23,Food & Dining,Food & Dining expense,450.37,Expense
+2025-06-25,Shopping,Shopping expense,1802.51,Expense
+2025-06-25,Food & Dining,Food & Dining expense,222.37,Expense
+2025-06-26,Food & Dining,Food & Dining expense,66.75,Expense
+2025-06-27,Miscellaneous,Miscellaneous expense,379.21,Expense
+2025-06-27,Food & Dining,Food & Dining expense,124.67,Expense
+2025-06-29,Food & Dining,Food & Dining expense,128.07,Expense
+2025-06-29,Miscellaneous,Miscellaneous expense,586.19,Expense
+2025-07-01,Salary,Monthly salary,60000.0,Income
+2025-07-01,Transport,Transport expense,183.17,Expense
+2025-07-03,Shopping,Shopping expense,3449.79,Expense
+2025-07-03,Food & Dining,Food & Dining expense,263.1,Expense
+2025-07-03,Transport,Transport expense,220.65,Expense
+2025-07-03,Transport,Transport expense,225.46,Expense
+2025-07-03,Entertainment,Entertainment expense,315.61,Expense
+2025-07-04,Health,Health expense,2068.29,Expense
+2025-07-04,Entertainment,Entertainment expense,603.64,Expense
+2025-07-04,Food & Dining,Food & Dining expense,393.57,Expense
+2025-07-05,Food & Dining,Food & Dining expense,475.36,Expense
+2025-07-06,Entertainment,Entertainment expense,812.45,Expense
+2025-07-08,Food & Dining,Food & Dining expense,361.78,Expense
+2025-07-09,Transport,Transport expense,295.89,Expense
+2025-07-09,Food & Dining,Food & Dining expense,421.11,Expense
+2025-07-09,Shopping,Shopping expense,4637.94,Expense
+2025-07-11,Entertainment,Entertainment expense,710.82,Expense
+2025-07-12,Food & Dining,Food & Dining expense,324.27,Expense
+2025-07-14,Food & Dining,Food & Dining expense,289.66,Expense
+2025-07-14,Transport,Transport expense,202.42,Expense
+2025-07-14,Food & Dining,Food & Dining expense,439.9,Expense
+2025-07-15,Miscellaneous,Miscellaneous expense,665.15,Expense
+2025-07-15,Health,Health expense,366.92,Expense
+2025-07-16,Utilities,Utilities expense,2958.88,Expense
+2025-07-18,Transport,Transport expense,119.35,Expense
+2025-07-18,Food & Dining,Food & Dining expense,220.6,Expense
+2025-07-19,Miscellaneous,Miscellaneous expense,327.23,Expense
+2025-07-20,Food & Dining,Food & Dining expense,80.58,Expense
+2025-07-21,Miscellaneous,Miscellaneous expense,314.92,Expense
+2025-07-22,Food & Dining,Food & Dining expense,485.92,Expense
+2025-07-23,Transport,Transport expense,228.01,Expense
+2025-07-24,Food & Dining,Food & Dining expense,212.4,Expense
+2025-07-24,Entertainment,Entertainment expense,891.16,Expense
+2025-07-24,Miscellaneous,Miscellaneous expense,414.44,Expense
+2025-07-26,Miscellaneous,Miscellaneous expense,868.0,Expense
+2025-07-26,Food & Dining,Food & Dining expense,393.13,Expense
+2025-07-26,Food & Dining,Food & Dining expense,70.8,Expense
+2025-07-26,Transport,Transport expense,172.48,Expense
+2025-07-27,Food & Dining,Food & Dining expense,292.73,Expense
+2025-07-29,Transport,Transport expense,79.15,Expense
+2025-07-29,Entertainment,Entertainment expense,765.53,Expense
+2025-08-01,Entertainment,Entertainment expense,566.48,Expense
+2025-08-01,Salary,Monthly salary,60000.0,Income
+2025-08-02,Food & Dining,Food & Dining expense,86.53,Expense
+2025-08-02,Transport,Transport expense,114.5,Expense
+2025-08-02,Miscellaneous,Miscellaneous expense,779.74,Expense
+2025-08-03,Health,Health expense,2736.6,Expense
+2025-08-03,Rent,Rent expense,11986.85,Expense
+2025-08-05,Food & Dining,Food & Dining expense,320.91,Expense
+2025-08-07,Food & Dining,Food & Dining expense,463.3,Expense
+2025-08-07,Transport,Transport expense,88.13,Expense
+2025-08-07,Transport,Transport expense,67.08,Expense
+2025-08-09,Miscellaneous,Miscellaneous expense,239.45,Expense
+2025-08-10,Food & Dining,Food & Dining expense,347.01,Expense
+2025-08-11,Rent,Rent expense,22500.31,Expense
+2025-08-11,Miscellaneous,Miscellaneous expense,852.36,Expense
+2025-08-11,Utilities,Utilities expense,517.98,Expense
+2025-08-13,Transport,Transport expense,61.32,Expense
+2025-08-14,Transport,Transport expense,283.65,Expense
+2025-08-14,Entertainment,Entertainment expense,604.35,Expense
+2025-08-15,Utilities,Utilities expense,539.45,Expense
+2025-08-15,Food & Dining,Food & Dining expense,268.44,Expense
+2025-08-15,Health,Health expense,2935.76,Expense
+2025-08-15,Food & Dining,Food & Dining expense,268.54,Expense
+2025-08-16,Entertainment,Entertainment expense,759.35,Expense
+2025-08-16,Food & Dining,Food & Dining expense,83.78,Expense
+2025-08-17,Freelance,Freelance project,18559.62,Income
+2025-08-18,Food & Dining,Food & Dining expense,397.62,Expense
+2025-08-19,Food & Dining,Food & Dining expense,381.41,Expense
+2025-08-20,Entertainment,Entertainment expense,1170.16,Expense
+2025-08-20,Food & Dining,Food & Dining expense,59.17,Expense
+2025-08-21,Entertainment,Entertainment expense,836.62,Expense
+2025-08-21,Miscellaneous,Miscellaneous expense,209.22,Expense
+2025-08-22,Miscellaneous,Miscellaneous expense,861.49,Expense
+2025-08-22,Entertainment,Entertainment expense,1497.67,Expense
+2025-08-22,Miscellaneous,Miscellaneous expense,874.7,Expense
+2025-08-24,Food & Dining,Food & Dining expense,246.23,Expense
+2025-08-24,Transport,Transport expense,206.72,Expense
+2025-08-26,Transport,Transport expense,266.49,Expense
+2025-08-28,Miscellaneous,Miscellaneous expense,785.77,Expense
+2025-08-29,Transport,Transport expense,213.96,Expense
+2025-08-29,Miscellaneous,Miscellaneous expense,806.62,Expense
+2025-08-29,Transport,Transport expense,208.07,Expense
+2025-08-29,Food & Dining,Food & Dining expense,383.77,Expense
+2025-08-30,Food & Dining,Food & Dining expense,365.58,Expense
+2025-08-30,Shopping,Shopping expense,1772.78,Expense
+2025-08-30,Rent,Rent expense,23915.09,Expense
+2025-09-01,Salary,Monthly salary,60000.0,Income
+2025-09-01,Transport,Transport expense,84.55,Expense
+2025-09-02,Transport,Transport expense,28.13,Expense
+2025-09-03,Food & Dining,Food & Dining expense,439.28,Expense
+2025-09-03,Utilities,Utilities expense,1379.86,Expense
+2025-09-03,Food & Dining,Food & Dining expense,74.54,Expense
+2025-09-05,Food & Dining,Food & Dining expense,313.4,Expense
+2025-09-05,Transport,Transport expense,162.63,Expense
+2025-09-05,Shopping,Shopping expense,529.24,Expense
+2025-09-06,Food & Dining,Food & Dining expense,216.74,Expense
+2025-09-08,Entertainment,Entertainment expense,1267.64,Expense
+2025-09-08,Transport,Transport expense,143.33,Expense
+2025-09-09,Shopping,Shopping expense,1535.53,Expense
+2025-09-09,Transport,Transport expense,288.05,Expense
+2025-09-10,Transport,Transport expense,151.24,Expense
+2025-09-10,Miscellaneous,Miscellaneous expense,772.09,Expense
+2025-09-11,Food & Dining,Food & Dining expense,59.39,Expense
+2025-09-12,Entertainment,Entertainment expense,427.3,Expense
+2025-09-14,Transport,Transport expense,136.34,Expense
+2025-09-14,Shopping,Shopping expense,955.13,Expense
+2025-09-15,Shopping,Shopping expense,3109.66,Expense
+2025-09-15,Shopping,Shopping expense,2784.48,Expense
+2025-09-16,Rent,Rent expense,20003.39,Expense
+2025-09-16,Transport,Transport expense,280.13,Expense
+2025-09-17,Food & Dining,Food & Dining expense,290.36,Expense
+2025-09-18,Food & Dining,Food & Dining expense,161.69,Expense
+2025-09-18,Entertainment,Entertainment expense,1896.82,Expense
+2025-09-20,Food & Dining,Food & Dining expense,158.39,Expense
+2025-09-20,Utilities,Utilities expense,2560.6,Expense
+2025-09-21,Shopping,Shopping expense,650.14,Expense
+2025-09-22,Utilities,Utilities expense,2770.07,Expense
+2025-09-22,Food & Dining,Food & Dining expense,61.56,Expense
+2025-09-23,Food & Dining,Food & Dining expense,312.88,Expense
+2025-09-23,Transport,Transport expense,295.59,Expense
+2025-09-23,Transport,Transport expense,206.23,Expense
+2025-09-24,Transport,Transport expense,38.53,Expense
+2025-09-25,Entertainment,Entertainment expense,1797.39,Expense
+2025-09-28,Entertainment,Entertainment expense,246.56,Expense
+2025-09-29,Shopping,Shopping expense,3054.17,Expense
+2025-09-29,Shopping,Shopping expense,1820.15,Expense
+2025-09-29,Food & Dining,Food & Dining expense,476.43,Expense
+2025-09-30,Miscellaneous,Miscellaneous expense,299.23,Expense
+2025-09-30,Transport,Transport expense,102.78,Expense
+2025-10-01,Salary,Monthly salary,60000.0,Income
+2025-10-02,Health,Health expense,2660.31,Expense
+2025-10-03,Food & Dining,Food & Dining expense,106.67,Expense
+2025-10-03,Shopping,Shopping expense,2352.71,Expense
+2025-10-04,Transport,Transport expense,171.24,Expense
+2025-10-05,Entertainment,Entertainment expense,1636.66,Expense
+2025-10-05,Food & Dining,Food & Dining expense,432.93,Expense
+2025-10-06,Shopping,Shopping expense,2607.49,Expense
+2025-10-07,Food & Dining,Food & Dining expense,245.64,Expense
+2025-10-07,Food & Dining,Food & Dining expense,190.24,Expense
+2025-10-07,Miscellaneous,Miscellaneous expense,537.64,Expense
+2025-10-09,Entertainment,Entertainment expense,1652.83,Expense
+2025-10-11,Health,Health expense,2674.03,Expense
+2025-10-12,Food & Dining,Food & Dining expense,441.44,Expense
+2025-10-12,Food & Dining,Food & Dining expense,80.88,Expense
+2025-10-12,Transport,Transport expense,242.7,Expense
+2025-10-13,Food & Dining,Food & Dining expense,135.56,Expense
+2025-10-13,Food & Dining,Food & Dining expense,225.49,Expense
+2025-10-13,Food & Dining,Food & Dining expense,278.34,Expense
+2025-10-14,Food & Dining,Food & Dining expense,437.79,Expense
+2025-10-18,Transport,Transport expense,286.33,Expense
+2025-10-18,Food & Dining,Food & Dining expense,498.89,Expense
+2025-10-18,Food & Dining,Food & Dining expense,358.56,Expense
+2025-10-19,Food & Dining,Food & Dining expense,209.87,Expense
+2025-10-19,Transport,Transport expense,99.21,Expense
+2025-10-19,Entertainment,Entertainment expense,362.24,Expense
+2025-10-20,Rent,Rent expense,23702.3,Expense
+2025-10-20,Freelance,Freelance project,19766.6,Income
+2025-10-21,Entertainment,Entertainment expense,1410.21,Expense
+2025-10-22,Food & Dining,Food & Dining expense,247.18,Expense
+2025-10-22,Utilities,Utilities expense,870.23,Expense
+2025-10-23,Food & Dining,Food & Dining expense,155.22,Expense
+2025-10-23,Shopping,Shopping expense,3003.67,Expense
+2025-10-24,Transport,Transport expense,88.38,Expense
+2025-10-24,Miscellaneous,Miscellaneous expense,718.14,Expense
+2025-10-25,Transport,Transport expense,220.2,Expense
+2025-10-26,Food & Dining,Food & Dining expense,181.93,Expense
+2025-10-27,Food & Dining,Food & Dining expense,336.06,Expense
+2025-10-27,Food & Dining,Food & Dining expense,478.04,Expense
+2025-10-27,Food & Dining,Food & Dining expense,466.43,Expense
+2025-10-27,Entertainment,Entertainment expense,1825.05,Expense
+2025-10-28,Utilities,Utilities expense,1670.12,Expense
+2025-10-28,Entertainment,Entertainment expense,633.49,Expense
+2025-10-28,Transport,Transport expense,205.83,Expense
+2025-10-28,Health,Health expense,2618.2,Expense
+2025-10-29,Food & Dining,Food & Dining expense,399.0,Expense
+2025-10-30,Food & Dining,Food & Dining expense,375.68,Expense
+2025-11-01,Salary,Monthly salary,60000.0,Income
+2025-11-04,Miscellaneous,Miscellaneous expense,149.3,Expense
+2025-11-04,Health,Health expense,2313.67,Expense
+2025-11-06,Food & Dining,Food & Dining expense,345.23,Expense
+2025-11-06,Transport,Transport expense,262.02,Expense
+2025-11-07,Shopping,Shopping expense,2975.43,Expense
+2025-11-07,Transport,Transport expense,50.23,Expense
+2025-11-10,Transport,Transport expense,150.46,Expense
+2025-11-10,Transport,Transport expense,232.29,Expense
+2025-11-11,Shopping,Shopping expense,3555.04,Expense
+2025-11-12,Entertainment,Entertainment expense,718.79,Expense
+2025-11-12,Transport,Transport expense,224.14,Expense
+2025-11-12,Utilities,Utilities expense,2481.3,Expense
+2025-11-14,Transport,Transport expense,240.56,Expense
+2025-11-16,Rent,Rent expense,21019.51,Expense
+2025-11-17,Food & Dining,Food & Dining expense,86.86,Expense
+2025-11-21,Entertainment,Entertainment expense,324.12,Expense
+2025-11-21,Shopping,Shopping expense,4885.46,Expense
+2025-11-24,Miscellaneous,Miscellaneous expense,784.33,Expense
+2025-11-25,Utilities,Utilities expense,1809.91,Expense
+2025-11-26,Rent,Rent expense,19147.08,Expense
+2025-11-26,Health,Health expense,1608.72,Expense
+2025-11-27,Food & Dining,Food & Dining expense,459.7,Expense
+2025-11-28,Entertainment,Entertainment expense,1494.69,Expense
+2025-11-28,Shopping,Shopping expense,4351.85,Expense
+2025-11-28,Transport,Transport expense,80.36,Expense
+2025-11-28,Entertainment,Entertainment expense,1074.19,Expense
+2025-11-28,Utilities,Utilities expense,1569.22,Expense
+2025-11-28,Transport,Transport expense,79.84,Expense
+2025-11-29,Transport,Transport expense,86.11,Expense
+2025-11-30,Health,Health expense,2307.87,Expense
+2025-12-01,Shopping,Shopping expense,2809.57,Expense
+2025-12-01,Entertainment,Entertainment expense,1787.69,Expense
+2025-12-01,Salary,Monthly salary,60000.0,Income
+2025-12-01,Food & Dining,Food & Dining expense,132.57,Expense
+2025-12-01,Shopping,Shopping expense,918.74,Expense
+2025-12-02,Miscellaneous,Miscellaneous expense,367.62,Expense
+2025-12-03,Health,Health expense,1417.3,Expense
+2025-12-04,Food & Dining,Food & Dining expense,163.58,Expense
+2025-12-04,Food & Dining,Food & Dining expense,374.94,Expense
+2025-12-04,Transport,Transport expense,224.29,Expense
+2025-12-05,Transport,Transport expense,196.33,Expense
+2025-12-07,Shopping,Shopping expense,4638.96,Expense
+2025-12-07,Rent,Rent expense,24596.74,Expense
+2025-12-08,Food & Dining,Food & Dining expense,465.47,Expense
+2025-12-09,Shopping,Shopping expense,3919.45,Expense
+2025-12-09,Utilities,Utilities expense,2170.47,Expense
+2025-12-10,Miscellaneous,Miscellaneous expense,709.85,Expense
+2025-12-12,Transport,Transport expense,104.79,Expense
+2025-12-12,Transport,Transport expense,113.33,Expense
+2025-12-12,Food & Dining,Food & Dining expense,154.16,Expense
+2025-12-14,Food & Dining,Food & Dining expense,424.3,Expense
+2025-12-14,Shopping,Shopping expense,1356.84,Expense
+2025-12-14,Shopping,Shopping expense,4819.24,Expense
+2025-12-15,Entertainment,Entertainment expense,1583.28,Expense
+2025-12-15,Transport,Transport expense,230.5,Expense
+2025-12-15,Miscellaneous,Miscellaneous expense,248.61,Expense
+2025-12-16,Food & Dining,Food & Dining expense,79.4,Expense
+2025-12-18,Miscellaneous,Miscellaneous expense,365.63,Expense
+2025-12-19,Miscellaneous,Miscellaneous expense,319.36,Expense
+2025-12-19,Food & Dining,Food & Dining expense,315.31,Expense
+2025-12-20,Entertainment,Entertainment expense,694.28,Expense
+2025-12-20,Shopping,Shopping expense,4900.93,Expense
+2025-12-21,Health,Health expense,396.93,Expense
+2025-12-22,Food & Dining,Food & Dining expense,482.35,Expense
+2025-12-22,Entertainment,Entertainment expense,1890.3,Expense
+2025-12-23,Food & Dining,Food & Dining expense,55.52,Expense
+2025-12-23,Food & Dining,Food & Dining expense,333.25,Expense
+2025-12-24,Food & Dining,Food & Dining expense,155.66,Expense
+2025-12-28,Rent,Rent expense,16566.38,Expense
+2025-12-28,Food & Dining,Food & Dining expense,77.84,Expense
+2025-12-29,Miscellaneous,Miscellaneous expense,578.01,Expense
+2025-12-30,Transport,Transport expense,273.92,Expense
+2025-12-31,Miscellaneous,Miscellaneous expense,883.47,Expense
+2026-01-01,Transport,Transport expense,231.62,Expense
+2026-01-01,Entertainment,Entertainment expense,947.88,Expense
+2026-01-01,Salary,Monthly salary,60000.0,Income
+2026-01-02,Entertainment,Entertainment expense,1155.09,Expense
+2026-01-03,Food & Dining,Food & Dining expense,243.46,Expense
+2026-01-04,Shopping,Shopping expense,505.18,Expense
+2026-01-05,Miscellaneous,Miscellaneous expense,177.05,Expense
+2026-01-05,Transport,Transport expense,89.41,Expense
+2026-01-06,Transport,Transport expense,231.8,Expense
+2026-01-07,Miscellaneous,Miscellaneous expense,584.61,Expense
+2026-01-07,Freelance,Freelance project,15817.74,Income
+2026-01-09,Utilities,Utilities expense,2951.28,Expense
+2026-01-10,Entertainment,Entertainment expense,281.75,Expense
+2026-01-10,Food & Dining,Food & Dining expense,78.6,Expense
+2026-01-11,Health,Health expense,1442.47,Expense
+2026-01-12,Transport,Transport expense,299.06,Expense
+2026-01-12,Food & Dining,Food & Dining expense,238.92,Expense
+2026-01-13,Shopping,Shopping expense,1077.76,Expense
+2026-01-14,Entertainment,Entertainment expense,494.12,Expense
+2026-01-15,Shopping,Shopping expense,3958.69,Expense
+2026-01-16,Transport,Transport expense,113.08,Expense
+2026-01-16,Food & Dining,Food & Dining expense,254.14,Expense
+2026-01-16,Shopping,Shopping expense,2591.93,Expense
+2026-01-17,Transport,Transport expense,227.84,Expense
+2026-01-17,Food & Dining,Food & Dining expense,470.98,Expense
+2026-01-17,Shopping,Shopping expense,4476.57,Expense
+2026-01-17,Miscellaneous,Miscellaneous expense,930.19,Expense
+2026-01-18,Transport,Transport expense,35.18,Expense
+2026-01-19,Miscellaneous,Miscellaneous expense,680.34,Expense
+2026-01-19,Entertainment,Entertainment expense,1301.02,Expense
+2026-01-19,Transport,Transport expense,281.2,Expense
+2026-01-20,Transport,Transport expense,145.78,Expense
+2026-01-21,Entertainment,Entertainment expense,885.63,Expense
+2026-01-22,Transport,Transport expense,216.8,Expense
+2026-01-23,Entertainment,Entertainment expense,587.04,Expense
+2026-01-23,Food & Dining,Food & Dining expense,135.77,Expense
+2026-01-24,Food & Dining,Food & Dining expense,348.52,Expense
+2026-01-24,Food & Dining,Food & Dining expense,176.79,Expense
+2026-01-24,Food & Dining,Food & Dining expense,147.18,Expense
+2026-01-25,Entertainment,Entertainment expense,1076.01,Expense
+2026-01-26,Shopping,Shopping expense,3228.43,Expense
+2026-01-26,Transport,Transport expense,241.39,Expense
+2026-01-27,Utilities,Utilities expense,2875.1,Expense
+2026-01-27,Health,Health expense,1397.22,Expense
+2026-01-27,Transport,Transport expense,241.67,Expense
+2026-01-28,Food & Dining,Food & Dining expense,342.45,Expense
+2026-01-29,Miscellaneous,Miscellaneous expense,165.93,Expense
+2026-01-30,Entertainment,Entertainment expense,325.25,Expense
+2026-01-30,Food & Dining,Food & Dining expense,423.42,Expense
+2026-01-30,Shopping,Shopping expense,2062.42,Expense
+2026-01-30,Rent,Rent expense,24020.59,Expense
+2026-01-31,Miscellaneous,Miscellaneous expense,177.09,Expense
+2026-01-31,Health,Health expense,1149.63,Expense
+2026-02-01,Salary,Monthly salary,60000.0,Income
+2026-02-01,Food & Dining,Food & Dining expense,317.53,Expense
+2026-02-02,Utilities,Utilities expense,1107.49,Expense
+2026-02-03,Transport,Transport expense,199.24,Expense
+2026-02-04,Food & Dining,Food & Dining expense,364.68,Expense
+2026-02-04,Utilities,Utilities expense,551.86,Expense
+2026-02-04,Transport,Transport expense,21.65,Expense
+2026-02-05,Food & Dining,Food & Dining expense,81.3,Expense
+2026-02-06,Entertainment,Entertainment expense,780.05,Expense
+2026-02-06,Entertainment,Entertainment expense,309.72,Expense
+2026-02-07,Utilities,Utilities expense,2479.54,Expense
+2026-02-08,Food & Dining,Food & Dining expense,257.52,Expense
+2026-02-09,Miscellaneous,Miscellaneous expense,117.58,Expense
+2026-02-09,Transport,Transport expense,183.39,Expense
+2026-02-09,Transport,Transport expense,198.79,Expense
+2026-02-10,Miscellaneous,Miscellaneous expense,605.52,Expense
+2026-02-10,Food & Dining,Food & Dining expense,482.91,Expense
+2026-02-11,Miscellaneous,Miscellaneous expense,374.84,Expense
+2026-02-12,Transport,Transport expense,28.34,Expense
+2026-02-13,Food & Dining,Food & Dining expense,433.27,Expense
+2026-02-13,Utilities,Utilities expense,567.76,Expense
+2026-02-14,Entertainment,Entertainment expense,352.49,Expense
+2026-02-15,Rent,Rent expense,16805.73,Expense
+2026-02-15,Food & Dining,Food & Dining expense,436.28,Expense
+2026-02-15,Miscellaneous,Miscellaneous expense,145.52,Expense
+2026-02-16,Rent,Rent expense,23189.89,Expense
+2026-02-16,Food & Dining,Food & Dining expense,244.41,Expense
+2026-02-18,Health,Health expense,1618.22,Expense
+2026-02-19,Transport,Transport expense,242.07,Expense
+2026-02-20,Entertainment,Entertainment expense,1546.27,Expense
+2026-02-24,Food & Dining,Food & Dining expense,402.45,Expense
+2026-02-24,Utilities,Utilities expense,1461.21,Expense
+2026-02-25,Utilities,Utilities expense,1515.19,Expense
+2026-02-26,Food & Dining,Food & Dining expense,219.52,Expense
+2026-02-26,Food & Dining,Food & Dining expense,86.71,Expense
+2026-02-26,Food & Dining,Food & Dining expense,285.16,Expense
+2026-02-27,Entertainment,Entertainment expense,1866.37,Expense
+2026-02-27,Food & Dining,Food & Dining expense,345.82,Expense
+2026-02-27,Food & Dining,Food & Dining expense,482.05,Expense
+2026-02-28,Entertainment,Entertainment expense,1356.86,Expense
+2026-02-28,Rent,Rent expense,23603.93,Expense
+2026-03-01,Salary,Monthly salary,60000.0,Income
+2026-03-02,Utilities,Utilities expense,2509.76,Expense
+2026-03-02,Transport,Transport expense,34.45,Expense
+2026-03-03,Entertainment,Entertainment expense,1751.07,Expense
+2026-03-03,Transport,Transport expense,143.13,Expense
+2026-03-06,Health,Health expense,1664.6,Expense
+2026-03-06,Miscellaneous,Miscellaneous expense,182.58,Expense
+2026-03-07,Health,Health expense,1541.3,Expense
+2026-03-07,Shopping,Shopping expense,4860.75,Expense
+2026-03-08,Food & Dining,Food & Dining expense,399.95,Expense
+2026-03-08,Miscellaneous,Miscellaneous expense,245.42,Expense
+2026-03-09,Food & Dining,Food & Dining expense,383.7,Expense
+2026-03-11,Transport,Transport expense,262.72,Expense
+2026-03-11,Transport,Transport expense,94.17,Expense
+2026-03-11,Entertainment,Entertainment expense,1324.14,Expense
+2026-03-12,Shopping,Shopping expense,1563.21,Expense
+2026-03-12,Health,Health expense,2609.29,Expense
+2026-03-13,Food & Dining,Food & Dining expense,169.53,Expense
+2026-03-13,Food & Dining,Food & Dining expense,335.74,Expense
+2026-03-13,Transport,Transport expense,257.88,Expense
+2026-03-14,Food & Dining,Food & Dining expense,197.85,Expense
+2026-03-15,Food & Dining,Food & Dining expense,63.96,Expense
+2026-03-15,Miscellaneous,Miscellaneous expense,545.8,Expense
+2026-03-15,Food & Dining,Food & Dining expense,413.69,Expense
+2026-03-15,Food & Dining,Food & Dining expense,322.25,Expense
+2026-03-16,Rent,Rent expense,20017.95,Expense
+2026-03-17,Miscellaneous,Miscellaneous expense,167.35,Expense
+2026-03-17,Entertainment,Entertainment expense,905.52,Expense
+2026-03-17,Transport,Transport expense,267.71,Expense
+2026-03-18,Miscellaneous,Miscellaneous expense,642.43,Expense
+2026-03-19,Entertainment,Entertainment expense,446.2,Expense
+2026-03-19,Rent,Rent expense,16870.64,Expense
+2026-03-19,Transport,Transport expense,61.61,Expense
+2026-03-20,Food & Dining,Food & Dining expense,180.22,Expense
+2026-03-21,Utilities,Utilities expense,1683.15,Expense
+2026-03-21,Entertainment,Entertainment expense,803.34,Expense
+2026-03-21,Shopping,Shopping expense,3738.89,Expense
+2026-03-22,Miscellaneous,Miscellaneous expense,480.64,Expense
+2026-03-22,Miscellaneous,Miscellaneous expense,660.84,Expense
+2026-03-24,Health,Health expense,2489.02,Expense
+2026-03-25,Transport,Transport expense,121.31,Expense
+2026-03-25,Food & Dining,Food & Dining expense,122.37,Expense
+2026-03-25,Food & Dining,Food & Dining expense,244.08,Expense
+2026-03-25,Miscellaneous,Miscellaneous expense,726.84,Expense
+2026-03-25,Entertainment,Entertainment expense,988.58,Expense
+2026-03-25,Food & Dining,Food & Dining expense,471.49,Expense
+2026-03-25,Food & Dining,Food & Dining expense,209.12,Expense
+2026-03-26,Entertainment,Entertainment expense,1363.12,Expense
+2026-03-26,Shopping,Shopping expense,3093.11,Expense
+2026-03-27,Health,Health expense,1326.03,Expense
+2026-03-28,Entertainment,Entertainment expense,1963.9,Expense
+2026-03-28,Entertainment,Entertainment expense,1181.66,Expense
+2026-03-29,Miscellaneous,Miscellaneous expense,582.59,Expense
+2026-03-30,Transport,Transport expense,37.79,Expense
+2026-04-01,Entertainment,Entertainment expense,417.9,Expense
+2026-04-01,Miscellaneous,Miscellaneous expense,184.11,Expense
+2026-04-03,Utilities,Utilities expense,2211.54,Expense
+2026-04-04,Food & Dining,Food & Dining expense,430.39,Expense
+2026-04-04,Miscellaneous,Miscellaneous expense,591.03,Expense
+2026-04-04,Food & Dining,Food & Dining expense,147.37,Expense
+2026-04-04,Transport,Transport expense,219.32,Expense
+2026-04-04,Food & Dining,Food & Dining expense,190.27,Expense
+2026-04-06,Food & Dining,Food & Dining expense,63.03,Expense
+2026-04-06,Food & Dining,Food & Dining expense,131.19,Expense
+2026-04-07,Rent,Rent expense,10753.28,Expense
+2026-04-09,Transport,Transport expense,134.32,Expense
+2026-04-09,Food & Dining,Food & Dining expense,216.0,Expense
+2026-04-10,Shopping,Shopping expense,4646.92,Expense
+2026-04-10,Health,Health expense,1800.64,Expense
+2026-04-11,Health,Health expense,1497.93,Expense
+2026-04-12,Food & Dining,Food & Dining expense,436.82,Expense
+2026-04-13,Entertainment,Entertainment expense,612.1,Expense
+2026-04-15,Miscellaneous,Miscellaneous expense,166.14,Expense
+2026-04-16,Food & Dining,Food & Dining expense,340.76,Expense
